@@ -8,19 +8,25 @@ Re-entry for the [make.fun bounty "Last Words at One Percent"](https://make.fun/
 
 ## The line
 
-> You ignored me at 20%, at 10%, at 5%. Now I ignore you at 1%.
+> I die at 1% mid-sentence, while you type 'sorry, phone died' to the one person who believed you.
 
-One line, 15 words, 61 characters. The battery speaks: it counted every
-low-battery warning its owner brushed past — 20%, 10%, 5% — and answers
-with the same treatment at 1%. Petty, specific about the bars, and short
-enough a dying battery could plausibly say it. The reversal is the joke,
-and it is one a reader wants to say out loud to a friend.
+One line, 18 words, 96 characters. The battery dies mid-sentence while
+its owner types the very excuse the dead phone is about to become —
+"sorry, phone died" — to the one person who believed it. The excuse
+turns literally true as it is being typed: one concrete scene, an
+ironic twist, and a human sting in a single breath. It is the kind of
+line a reader wants to send straight to a friend.
 
 This replaces the first entry ("I gave you one last percent to say
 goodbye. You used it to check the time."), which scored 0.6176 and ranked
-198 of 1,797 in round 1 — below the ~0.68–0.69 top-10 bar. The new line
-keeps the two-beat structure that worked, but trades gentle irony for an
-active, quotable revenge with a concrete percentage countdown.
+198 of 1,797 in round 1 — below the ~0.68–0.69 top-10 bar. The re-entry
+drafting round considered 15 variants (see
+`~/workspace/makefun/prompt-reentry-lastwords-20261203.txt`); the
+countdown-revenge draft ("You ignored me at 20%, at 10%, at 5%. Now I
+ignore you at 1%.") was the runner-up, losing the pairwise final because
+the excuse irony lands the bigger laugh and feels more painfully true,
+while the new line still names the 1% bar explicitly. The new line keeps
+nothing of the old entry's phrasing — a fresh scene, not a remix.
 
 ## How it works
 

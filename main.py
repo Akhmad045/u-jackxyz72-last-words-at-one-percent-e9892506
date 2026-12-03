@@ -7,15 +7,17 @@ goes black to /output/entry.txt.
 Gate (RULES.txt): /output/entry.txt must be UTF-8 text of 1 to 200
 characters, not only white space, exactly one line.
 
-The line: the battery answers every ignored low-battery warning with
-the same treatment, at 1%. A countdown of the percentages the owner
-brushed past, then the reversal — petty, specific about the bars, and
-short enough a dying battery could plausibly say it.
+The line: the battery dies mid-sentence while its owner types the very
+excuse the dead phone will become — "sorry, phone died" — to the one
+person who believed it. One concrete scene, the irony doing the work:
+the excuse turns literally true as it is being typed. Short enough a
+dying battery could plausibly say it, specific about the 1% bar, and
+quotable out loud.
 """
 
 import os
 
-LINE = "You ignored me at 20%, at 10%, at 5%. Now I ignore you at 1%."
+LINE = "I die at 1% mid-sentence, while you type 'sorry, phone died' to the one person who believed you."
 
 MAX_CHARS = 200
 MIN_CHARS = 1
@@ -31,11 +33,11 @@ def validate(line):
 
 
 def report(line):
-    """Summarise the submitted line: size, words, countdown steps."""
-    countdown = [p for p in ("20%", "10%", "5%", "1%") if p in line]
+    """Summarise the submitted line: size, words, the 1% bar it names."""
     assert "1%" in line, "the battery speaks at 1%"
+    assert "sorry, phone died" in line, "the excuse is the twist"
     return (f"{line} ({len(line.encode('utf-8'))} bytes, "
-            f"{len(line.split())} words, countdown: {' '.join(countdown)})")
+            f"{len(line.split())} words, names the 1% bar)")
 
 
 def main():
